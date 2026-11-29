@@ -14,6 +14,7 @@
 - This global file syncs to all my machines, so treat statements here as machine-neutral: always check `hostname` before assuming where you are. The machines:
   - **aurora** — NVIDIA DGX Spark (ARM64, Linux). My default dev box; all personal dev happens here except game dev. Sessions very often run directly ON aurora, not remote from it: when `hostname` is `aurora`, don't tell me to `ssh` in or treat it as remote — its paths and services are local to you
   - **Chozo** — my local Mac. Game development happens here (local, not on aurora)
+  - **Norfair** — headless Mac mini (Apple M6), reached over SSH (`ssh norfair`). The dev box for work that needs macOS or Xcode; aurora stays the default for everything else
   - **XG7GT4XJLW** — work laptop (Galileo, macOS)
 - Repos live under `~/dev/` on aurora and `~/Developer/` on the Macs, organized as `owner/repo`. Most use the bare-repo worktree pattern: a `.bare/` directory holds the git data, a `.git` file points to it, and worktree folders sit alongside — with the default branch kept as a permanent worktree checkout
 - aurora has no browser. There, write HTML reports (architecture reviews, test reports, rendered diagrams) to `~/reports/<owner>/<repo>/` and give me the link `https://reports.lab.mlm.dev/<owner>/<repo>/<file>` instead of running `xdg-open`
