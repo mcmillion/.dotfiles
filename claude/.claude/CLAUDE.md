@@ -7,6 +7,7 @@
 - Leave existing comments alone unless they're now wrong
 - In code, files, commit messages, and shell commands, use only ASCII characters; no emojis or special Unicode unless I ask. Chat replies may use them
 - When giving me shell commands to copy/paste, format them to wrap at 80 characters whenever possible (use `\` line continuations, break on pipes/`&&`, etc). Long single-line commands that soft-wrap in the terminal cause copy/paste problems
+- Never suggest a `! <command>` if it needs interactive input (sudo or other passwords, browser/device logins, prompts, `ssh -t`): the Claude Code prompt handles that badly. Find a non-interactive route first; if there is none, tell me to run it in a separate terminal and give it without the `!`
 
 ## Environment / Machines
 
