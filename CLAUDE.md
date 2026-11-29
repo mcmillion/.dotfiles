@@ -127,7 +127,6 @@ that are still being written into the working tree.
   single correct version to sync. Do not propose adding it
 - `opencode/` - opencode configuration and theme. Stow with `--no-folding`:
   opencode installs its plugins into the same directory
-- `codex/` - Codex CLI configuration (`config.toml`, global `AGENTS.md`, notifier)
 - `pi/` - Pi coding agent (pi.dev) global settings (`.pi/agent/settings.json`).
   Only settings.json is stowed; auth.json, sessions, and the model cache stay
   out of the repo. Skills are reused from Claude by pointing the `skills` setting

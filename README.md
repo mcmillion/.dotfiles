@@ -22,7 +22,6 @@ This repository contains configuration for the following tools:
 ### Utilities
 - **EditorConfig** - Consistent coding styles across editors
 - **Claude** - AI assistant configuration
-- **Codex** - OpenAI Codex CLI configuration
 - **fzf** - Command-line fuzzy finder
 - **ripgrep** - Fast text search tool
 - **zoxide** - Smart directory jumper
@@ -82,7 +81,7 @@ Shared (both macOS and Linux):
 # stow use per-file symlinks instead.
 mkdir -p ~/.local/bin
 
-stow zsh nvim starship asdf homebrew editorconfig codex \
+stow zsh nvim starship asdf homebrew editorconfig \
   ripgrep yazi lazygit lazydocker ghostty tuxedo ruby presenterm bin
 
 # These tools write runtime state next to their config. --no-folding links
@@ -151,13 +150,3 @@ the OS genuinely differs.
   auto-launches/attaches herdr for interactive shells, skipping when already
   inside herdr (`$HERDR_ENV`), in VS Code's terminal, or when herdr is
   absent.
-
-### Codex Notes
-
-Only Codex instructions/support files are stow-managed here. Keep
-`~/.codex/config.toml` local and machine-specific.
-
-The `codex` package currently manages:
-- `~/.codex/AGENTS.md`
-- `~/.codex/agents/*` custom subagents
-- `~/.agents/skills/grill-me` for design interrogation before implementation

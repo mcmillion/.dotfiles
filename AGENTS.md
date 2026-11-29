@@ -20,7 +20,6 @@ brew update && brew upgrade
 
 ```bash
 stow */
-stow codex
 stow claude
 stow nvim
 stow -D tool-name
@@ -37,7 +36,6 @@ stow --dotfiles git
 
 ## Tool Areas
 
-- `codex/` contains global Codex CLI config under `~/.codex/`
 - `claude/` contains Claude Code config under `~/.claude/`
 - `homebrew/` contains the Brewfile
 - Most other directories are application-specific dotfiles packages
