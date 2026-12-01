@@ -5,3 +5,6 @@
 #==============================================================================
 
 _pp /home/linuxbrew/.linuxbrew/bin
+
+# ADAM operator scripts (aurora only)
+[[ -d $HOME/orchestration/bin ]] && _pp $HOME/orchestration/bin
