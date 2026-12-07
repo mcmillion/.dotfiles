@@ -82,7 +82,7 @@ Shared (both macOS and Linux):
 mkdir -p ~/.local/bin
 
 stow zsh nvim starship asdf homebrew editorconfig \
-  ripgrep yazi lazygit lazydocker ghostty tuxedo ruby presenterm bin
+  ripgrep yazi lazygit lazydocker ghostty ruby presenterm bin
 
 # These tools write runtime state next to their config. --no-folding links
 # the files instead of the directory, so that state stays out of this repo.
