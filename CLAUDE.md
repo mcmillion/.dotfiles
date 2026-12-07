@@ -49,6 +49,10 @@ stow --no-folding pi
 # Remove/unlink configuration
 stow -D tool-name
 
+# Windows (ridley) has no GNU Stow; stow.ps1 is the stand-in. It always links
+# per file (like --no-folding) and takes -D to unlink. Run from PowerShell.
+.\stow.ps1 claude wezterm
+
 # Re-link after changes
 stow -R tool-name
 ```
@@ -87,6 +91,8 @@ that are still being written into the working tree.
 **Terminal & Shell**
 - `zsh/` - Zsh shell configuration (.zshrc, .zprofile)
 - `ghostty/` - Ghostty terminal emulator configuration
+- `wezterm/` - WezTerm terminal config (`.config/wezterm/wezterm.lua`). Used on
+  Windows (ridley) only, stowed with `stow.ps1`; opens straight into herdr
 - `herdr/` - Agent-aware terminal multiplexer (Ctrl+A prefix) for AI coding agents
 - `starship/` - Cross-shell prompt with Git integration
 - `blink/` - Blink Shell (iOS/iPadOS) themes. NOT stowed: Blink installs themes

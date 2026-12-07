@@ -30,6 +30,7 @@ This repository contains configuration for the following tools:
 
 ### Applications (via Homebrew Cask)
 - **Ghostty** - GPU-accelerated terminal emulator
+- **WezTerm** - Terminal on Windows (ridley), opens straight into herdr
 - **Raycast** - Productivity launcher
 
 ## Setup Instructions
@@ -100,6 +101,15 @@ stow karabiner   # keyboard remapping (macOS-only)
 
 Linux: skip `karabiner` (macOS-only).
 
+Windows (ridley): there is no GNU Stow, so `stow.ps1` stands in for
+`stow --no-folding`. It needs Developer Mode on (unprivileged symlinks). Only
+`claude` and `wezterm` are stowed there:
+
+```powershell
+.\stow.ps1 claude wezterm      # link
+.\stow.ps1 -D wezterm          # unlink
+```
+
 5. Reload your shell or start a new terminal session to apply changes.
 
 ### Managing Configurations
@@ -146,6 +156,11 @@ the OS genuinely differs.
   shared config includes. `~/.ssh/config` sets `IdentityAgent none` so no
   agent is involved. `git/.allowed_signers` lists every machine's key, plus
   retired ones so old commits still verify.
+- **Windows.** Not a full target: no Homebrew, zsh, or GNU Stow. `stow.ps1`
+  links each file of a package into `$HOME` (always per-file, like
+  `stow --no-folding`), skips conflicts instead of overwriting, and takes `-D`
+  to unlink. Packages keep the same `$HOME`-mirroring layout as everywhere
+  else, so a package works with either tool.
 - **herdr.** Cross-platform; installed via the shared Brewfile. `~/.zshrc`
   auto-launches/attaches herdr for interactive shells, skipping when already
   inside herdr (`$HERDR_ENV`), in VS Code's terminal, or when herdr is
