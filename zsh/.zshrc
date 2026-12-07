@@ -28,8 +28,7 @@ zstyle ':completion:*:(mosh|ssh|scp|sftp|rsync):*' ignored-patterns '*.*'
 
 # Auto-ls when cd-ing into directories
 cd () {
-  builtin cd "$@";
-  ls -Ah --color=auto;
+  builtin cd "$@" && ls -Ah --color=auto
 }
 
 
