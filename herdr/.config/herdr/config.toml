@@ -93,12 +93,6 @@ key = "prefix+g"
 type = "pane"
 command = "gh dash"
 
-# tuxedo todo
-[[keys.command]]
-key = "prefix+t"
-type = "pane"
-command = "tuxedo ~/todo.txt"
-
 # new worktree: prompt for branch, create sibling worktree, template env from
 # 1Password, open it focused. Pane lingers on error so warnings stay readable.
 [[keys.command]]
