@@ -67,6 +67,6 @@
 - Route notes and todos to the vault matching their topic; never put work content in the personal vault
 - The personal vault's folder map is `~/obsidian/personal/agents/README.md`; read it before writing there
 - Within a vault: topical `kebab-case` folders; never create notes at vault root
-- `_todo.md` / `_links.md` hold per-folder tasks and links; append rather than creating new notes. If I ask you to add or complete a task, edit the matching `_todo.md`, and only check off items you actually finished
+- Each topic folder can hold three special notes: `_index.md` is its index page (overview and map of the folder's notes), `_todo.md` its todos, `_links.md` its links. Append to these rather than creating new notes. If I ask you to add or complete a task, edit the matching `_todo.md`, and only check off items you actually finished
 - When creating/editing notes, preserve existing frontmatter and wikilinks
 - Do not reorganize vault structure without being asked
