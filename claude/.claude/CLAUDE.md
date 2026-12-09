@@ -32,6 +32,7 @@
 
 - Sessions very often run directly ON aurora. When `hostname` is `aurora`, don't tell me to `ssh` in or treat it as remote: its paths and services are local to you
 - asdf is the runtime version manager on every machine
+- On macOS, never assume GNU or BSD versions of shell tools (`dd`, `sed`, `date`, etc.): some Macs put GNU coreutils first on PATH, others don't, and `sed` can differ from the rest. Run `type -a <tool>` before using flags whose syntax differs
 
 ## Repos and worktrees
 
