@@ -28,6 +28,7 @@
 | `aurora` | Homelab, NVIDIA DGX Spark. Default box for personal dev (not game dev) | Linux, ARM64 | herdr; ssh to the other homelab machines |
 | `norfair` | Homelab, headless Mac mini (Apple M6). Only for work that needs macOS or Xcode | macOS | Reached with `ssh norfair` |
 | `maridia` | Homelab server. Runs most of the homelab containers | Linux | ssh from aurora |
+| `mako` | Isolated, dedicated server for BitPivot work only. Minisforum MS-A1 (Ryzen 9 9950X, 64 GB, 2 TB NVMe), like maridia | Linux (Ubuntu), x86_64 | herdr; on Tailscale. Holds only the bitpivot vault, kept synced by Obsidian Headless (`obsidian-sync-bitpivot` user service) |
 | `ridley` | Gaming PC. I watch aurora sessions from here; Claude runs on aurora, not here | Windows | wezterm + herdr |
 
 - Sessions very often run directly ON aurora. When `hostname` is `aurora`, don't tell me to `ssh` in or treat it as remote: its paths and services are local to you
@@ -61,7 +62,7 @@
 
 - Obsidian holds all notes and todos, mine and yours. There is no separate todo list
 - Vaults (each is a separate Obsidian vault, not a folder):
-  - Personal: `~/obsidian/personal` (every machine)
+  - Personal: `~/obsidian/personal` (every machine except `mako`)
   - Galileo (employer / work): `~/obsidian/galileo` (`XG7GT4XJLW` only)
   - BitPivot (my company, dev work): `~/obsidian/bitpivot` (personal machines only, never `XG7GT4XJLW`)
   - Black Omen Studio (my company, game dev): `~/obsidian/black-omen` (personal machines only, never `XG7GT4XJLW`; in practice `Chozo`, since game dev happens there)
